@@ -1,0 +1,73 @@
+{
+  "categories": [
+    "Электроника",
+    "Одежда",
+    "Дом"
+  ],
+  "nextProductId": 10,
+  "products": [
+    {
+      "id": 1,
+      "name": "Ноутбук",
+      "category": "Электроника",
+      "price": 85000,
+      "isArchived": false
+    },
+    {
+      "id": 2,
+      "name": "Футболка",
+      "category": "Одежда",
+      "price": 1500,
+      "isArchived": false
+    },
+    {
+      "id": 3,
+      "name": "Чайник",
+      "category": "Дом",
+      "price": 2800,
+      "isArchived": false
+    },
+    {
+      "id": 4,
+      "name": "Телефон",
+      "category": "Электроника",
+      "price": 35000,
+      "isArchived": false
+    },
+    {
+      "id": 5,
+      "name": "Куртка",
+      "category": "Одежда",
+      "price": 6200,
+      "isArchived": false
+    },
+    {
+      "id": 6,
+      "name": "Настольная лампа",
+      "category": "Дом",
+      "price": 3900,
+      "isArchived": false
+    },
+    {
+      "id": 7,
+      "name": "Наушники",
+      "category": "Электроника",
+      "price": 4500,
+      "isArchived": false
+    },
+    {
+      "id": 8,
+      "name": "Джинсы",
+      "category": "Одежда",
+      "price": 3200,
+      "isArchived": false
+    },
+    {
+      "id": 9,
+      "name": "Кружка",
+      "category": "Дом",
+      "price": 650,
+      "isArchived": false
+    }
+  ]
+}
